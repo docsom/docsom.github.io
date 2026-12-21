@@ -151,13 +151,12 @@ footer {
   .name {
     font-size: 28px;
   }
-  /* six links as two tidy rows of three, without slashes left hanging at a line end */
+  /* links as a centred row that wraps evenly, without slashes left hanging at a line end */
   .links {
-    display: grid;
-    grid-template-columns: repeat(3, auto);
+    display: flex;
+    flex-wrap: wrap;
     justify-content: center;
-    justify-items: center;
-    gap: 10px 28px;
+    gap: 10px 26px;
     margin-top: 1.4em;
   }
   .links .sep {
